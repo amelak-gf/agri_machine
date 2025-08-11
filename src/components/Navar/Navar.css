@@ -1,0 +1,75 @@
+.navar{
+    display:flex;
+    justify-content: space-around;
+    padding: 10px;
+    box-shadow: 0 1px 3px -2px black;
+    background-color: rgb(198, 49, 228);
+}
+.navar-logo{
+    display: flex;
+    align-items: center;
+    
+    gap :10px;
+}
+.navar-logo p{
+    color: blue;
+    font-size: 18px;
+    font-weight: 600;
+}
+.navar-menu{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: rgb(18, 29, 1);
+    font-size: 20px;
+    font-weight: 500;
+}
+.navar-menu {
+    display: flex;
+    flex-direction: horizontal;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    cursor: pointer;
+
+}
+.navar-menu hr{
+    border: none;
+    width: 80%;
+    height: 2px;
+    background: red;
+    border-radius: 10px;
+
+}
+.navar-login-cart{
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+.navar-login-cart button{
+    width: 150px;
+    height: 50px;
+    outline: none;
+    border: 1px solid rgb(77, 1, 1);
+    border-radius: 100px;
+    color: aqua;
+    font-size: 500;
+    background: rgb(66, 59, 59);
+    cursor: pointer;
+}
+.navar-login-cart button:active{
+    background: rgb(216, 33, 13);
+}
+.navar-cart-count{
+    height: 22px;
+    width: 22px;
+    justify-items: center;
+    align-items: center;
+    display: flex;
+    margin-top: -50px;
+    margin-left: -55px;
+    border-radius: 11px;
+    font-size: 14px;
+    background: red;
+    color: white;
+}

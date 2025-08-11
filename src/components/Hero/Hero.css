@@ -1,0 +1,42 @@
+.hero{
+    height: 100hv;
+    background: rgb(243, 240, 73);
+    display: flex;
+}
+.hero-left{
+    flex: 1;
+    justify-content: center;
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    padding-left: 180px;
+    line-height: 1.1;
+}
+.hero-left h2{
+    font-size: 60px;
+    color: rgb(29, 132, 216);
+    font-weight: 500;
+}
+.hero-left p{
+    font-size: 60px;
+    color: rgb(160, 102, 102);
+    font-weight: 500;
+
+}
+.hero-hand-icon{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+
+}
+.hero-hand-icon img{
+    width: 100px;
+    
+}
+.hero-right{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} 
