@@ -5,7 +5,7 @@ import logo from '../Assets/logo.png';
 import cart_icon from '../Assets/cart_icon.png';
 import { Link } from 'react-router-dom';
 const Navar = () => {
-    const [menu,setMenu]=useState("choper");
+    const [menu,setMenu]=useState("products");
   return (
     <div className='navar'
 >        <div className='navar-logo'>
@@ -15,9 +15,10 @@ const Navar = () => {
         </div>
         <ul className='navar-menu'>
             <li onClick={()=>{setMenu("Home")}}><Link style={{textDecoration: 'none'}} to='/'>Home</Link> {menu==="Home"?<hr/>:<></>}</li>
-            <li onClick={()=>{setMenu("Choper")}}><Link style={{textDecoration: 'none'}} to='/Choper'>Choper</Link> {menu==="Choper"?<hr/>:<></>}</li>
-            <li onClick={()=>{setMenu("Sheller")}}><Link style={{textDecoration: 'none'}}  to='/Sheller'>Sheller</Link> {menu==="Sheller"?<hr/>:<></>}   </li>
-            <li onClick={()=>{setMenu("Grinding ")}}><Link style={{textDecoration: 'none'}} to='/Grinding'>Grinding</Link> {menu==="Grinding "?<hr/>:<></>}  </li>
+            <li onClick={()=>{setMenu("products")}}><Link style={{textDecoration: 'none'}} to='/products'>products</Link> {menu==="products"?<hr/>:<></>}</li>
+              
+            
+            <a href="https://t.me/mache_12 " target='hey'>chat</a>
         </ul>
         <div className="navar-login-cart">
            <Link to='/login'><button>login</button></Link>

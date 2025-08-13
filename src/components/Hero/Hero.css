@@ -1,6 +1,6 @@
 .hero{
     height: 100hv;
-    background: rgb(243, 240, 73);
+    background: rgba(162, 96, 175, 0.253);
     display: flex;
 }
 .hero-left{

@@ -9,7 +9,7 @@ const Hero = () => {
             <h2>New arivals only</h2>
             <div>
                 <div className="hero-hand-icon">
-                    <p>50% reduction</p>
+                    <p>15% reduced</p>
                     <img src={hand_icon} alt=""/>
                 </div>
                 <p>up to Auguset 30</p>

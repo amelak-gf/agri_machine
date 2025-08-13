@@ -4,7 +4,7 @@
     justify-content: center;
     gap: 5px;
     flex-direction: column;
-    background-color: rgb(11, 166, 228);
+    background-color: rgb(165, 245, 245);
 }
 .footr_logo{
     display: flex;
@@ -22,7 +22,7 @@
     display: flex;
     list-style: none;
     gap: 50px;
-    color: aqua;
+    color: rgb(165, 111, 226);
     
     font-size: 20px;
 }
@@ -40,7 +40,7 @@
 .footer _icons_continer{
     padding: 10px;
     padding-bottom: 6px;
-    background: #340dcf;
+    background: #c5bbeb;
     border: 1px solid #450dd1;
 }
 .footer_copy_right{
@@ -51,5 +51,5 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    margin-bottom: 20px;
+    
 }

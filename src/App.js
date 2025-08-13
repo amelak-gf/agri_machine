@@ -1,34 +1,36 @@
-
 import './App.css';
 import Navar from './components/Navar/Navar';
 import Footer from './components/Footer/Footer';
-import { BrowserRouter, Routes, Route} from 'react-router-dom';
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Home from './pages/Home';
-//import Homecatagory from './pages/Homecatagory';
-//import Product from './pages/Product';
-//import Loginsinup from './pages/Loginsinup';
-//import Cart from './pages/Cart';
-
-
+import Homecatagory from './pages/Homecatagory';
+import Loginsignup from './pages/Loginsignup';
+import Product from './pages/Product';
+ import Cart from './pages/Cart';
+//import Payform from './components/Payform/payform';
 
 function App() {
   return (
-    <div >
-      
+    <div>
       <BrowserRouter>
-       <Navar/>
+      
+        <Navar />
+        
         <Routes>
-          <Route path='/' element={<Home/>}/>
-          <Route path='/Choper' element={<homecatagory catagory="Choper"/>}/>
-          <Route path='/sheller' element={<homecatagory catagory="sheller"/>}/>
-          <Route path='/grinding' element={<homecatagory catagory="grinding"/>}/>
-          <Route path='/product' element={<product/>}>
-              <Route path=':productId' element={<product/>}/>
+          <Route path='/' element={<Loginsignup />} />
+          <Route path='/home' element={<Home />} />
+          <Route path='/products' element={<Homecatagory catagory="products" />} />
+          <Route path='/sheller' element={<Homecatagory catagory="sheller" />} />
+          <Route path='/grinding' element={<Homecatagory catagory="grinding" />} />
+          {/* Uncomment and fix these if you have Product and Cart components */}
+           <Route path='/product' element={<Product />}>
+            {/*<Route path=':productId' element={<Product />} />*/}
           </Route>
-          <Route path='/login' element={<loginsignup/>}/>'
-          <Route path='/cart' element={<cart/>}/>
+          <Route path='/cart' element={<Cart />} /> 
+          <Route path='/login' element={<Loginsignup />} />
         </Routes>
-        <Footer/>
+        <Footer />
+        
       </BrowserRouter>
     </div>
   );
