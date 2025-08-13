@@ -8,7 +8,7 @@ const Payform = () => {
         <ul>
             
         
-           <li onClick={()=>{setMenu("telebirr")}}><Link style={{textDecoration: 'none'}} to='/'>telebir</Link> {menu==="telebirr"?<hr/>:<></>}</li>
+           <li onClick={()=>{setMenu("telebirr")}}><Link style={{textDecoration: 'none'}} to='/telebir'></Link> {menu==="telebirr"?<hr/>:<></>}</li>
             <li onClick={()=>{setMenu("abysiniya")}}><Link style={{textDecoration: 'none'}} to='/abysiniya'>abysiniya bank</Link> {menu==="abysiniya"?<hr/>:<></>}</li>
             <li onClick={()=>{setMenu("commercial")}}><Link style={{textDecoration: 'none'}}  to='/commercial'>commercial bank</Link> {menu==="commercial"?<hr/>:<></>}   </li>
             </ul>
